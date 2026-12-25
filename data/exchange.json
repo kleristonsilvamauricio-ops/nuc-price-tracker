@@ -5,12 +5,12 @@
   "rate": 5.6779,
   "reference_date": "2026-12-24",
   "observed_at": "2026-12-24T14:08:38+00:00",
-  "checked_at": "2026-12-24T21:15:18+00:00",
-  "last_success_at": "2026-12-24T21:15:18+00:00",
+  "checked_at": "2026-12-25T21:16:23+00:00",
+  "last_success_at": "2026-12-25T21:16:23+00:00",
   "status": "ready",
   "source": {
     "name": "Banco Central do Brasil · PTAX venda",
-    "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@dataInicial='12-14-2026'&@dataFinalCotacao='12-24-2026'&$top=1&$orderby=dataHoraCotacao%20desc&$format=json",
+    "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@dataInicial='12-15-2026'&@dataFinalCotacao='12-25-2026'&$top=1&$orderby=dataHoraCotacao%20desc&$format=json",
     "dataset": "https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios",
     "license": "ODbL"
   },
